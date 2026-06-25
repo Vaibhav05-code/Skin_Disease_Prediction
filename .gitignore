@@ -1,0 +1,6 @@
+venv/
+Dataset/
+Model/
+__pycache__/
+*.pyc
+.vscode/
